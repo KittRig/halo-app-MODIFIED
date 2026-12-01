@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+
+<!-- Designed with FXForge. fxforge-meta theme="Graphite" accent="" font="System" -->
+
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml/1" fx:controller="nl.dreamteam.InstellingenController" stylesheets="@theme.css" prefHeight="680" prefWidth="900" spacing="20" style="-fx-padding: 32;">
+    <children>
+        <VBox spacing="4">
+            <children>
+                <Label text="Instellingen" styleClass="h2" />
+                <Label text="Beheer je gegevens" styleClass="muted" />
+            </children>
+        </VBox>
+        <VBox spacing="0" styleClass="card" style="-fx-padding: 8 24 20 24;">
+            <children>
+                <HBox alignment="CENTER_LEFT" spacing="16" style="-fx-padding: 14 0 14 0;">
+                    <children>
+                        <VBox spacing="2">
+                            <children>
+                                <Label text="Email" styleClass="field-label" />
+                                <Label text="Je huidige email veranderen" styleClass="muted" />
+                            </children>
+                        </VBox>
+                        <TextField fx:id="emailVeld" promptText="Typ hier…" HBox.hgrow="ALWAYS" maxWidth="Infinity" />
+                    </children>
+                </HBox>
+                <Separator />
+                <HBox alignment="CENTER_LEFT" spacing="16" style="-fx-padding: 14 0 14 0;">
+                    <children>
+                        <VBox spacing="2">
+                            <children>
+                                <Label text="Wachtwoord" styleClass="field-label" />
+                                <Label text="Je huidige wachtwoord veranderen" styleClass="muted" />
+                            </children>
+                        </VBox>
+                        <PasswordField fx:id="wachtwoordVeld" maxWidth="Infinity" promptText="Typ hier…" HBox.hgrow="ALWAYS" />
+                    </children>
+                </HBox>
+                <Separator />
+                <HBox alignment="CENTER_LEFT" spacing="16" style="-fx-padding: 14 0 14 0;">
+                    <children>
+                        <VBox spacing="2">
+                            <children>
+                                <Label text="Naam" styleClass="field-label" />
+                                <Label text="Alleen jij ziet dit" styleClass="muted" />
+                            </children>
+                        </VBox>
+                        <TextField fx:id="naamVeld" maxWidth="Infinity" promptText="Typ hier…" HBox.hgrow="ALWAYS" />
+                    </children>
+                </HBox>
+                <Separator />
+                <HBox alignment="CENTER_LEFT" spacing="16" style="-fx-padding: 14 0 14 0;">
+                    <children>
+                        <VBox spacing="2">
+                            <children>
+                                <Label text="Gebruikersnaam" styleClass="field-label" />
+                                <Label text="Iedereen ziet dit" styleClass="muted" />
+                            </children>
+                        </VBox>
+                        <TextField fx:id="gebruikersnaamVeld" maxWidth="Infinity" promptText="Typ hier…" HBox.hgrow="ALWAYS" />
+                    </children>
+                </HBox>
+                <Separator />
+            </children>
+        </VBox>
+        <HBox alignment="CENTER_RIGHT" spacing="10">
+            <children>
+                <Label fx:id="meldingLabel" styleClass="muted" />
+                <Button fx:id="annuleerKnop" text="Annuleren" onAction="#handleAnnuleren" />
+                <Button fx:id="opslaanKnop" onAction="#handleOpslaan" text="Opslaan" styleClass="btn-primary" />
+            </children>
+        </HBox>
+    </children>
+</VBox>

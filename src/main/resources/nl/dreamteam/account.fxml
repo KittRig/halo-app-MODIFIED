@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+
+<!-- Designed with FXForge. fxforge-meta theme="Graphite" accent="" font="System" -->
+
+<StackPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml/1" fx:controller="nl.dreamteam.AccountController" stylesheets="@theme.css" prefWidth="1000" prefHeight="680">
+    <children>
+        <VBox spacing="14" maxWidth="380" maxHeight="-Infinity" styleClass="card" style="-fx-padding: 32;">
+            <children>
+                <Label text="Welkom" styleClass="h2" />
+                <Label text="Maak een account om verder te gaan" styleClass="muted" />
+                <VBox spacing="6">
+                    <children>
+                        <Label text="E-mail" styleClass="field-label" />
+                        <TextField fx:id="emailVeld" promptText="je@voorbeeld.nl" />
+                    </children>
+                </VBox>
+                <VBox spacing="6">
+                    <children>
+                        <Label text="Wachtwoord" styleClass="field-label" />
+                        <PasswordField fx:id="wachtwoordVeld" promptText="••••••••" />
+                    </children>
+                </VBox>
+                <Label fx:id="foutLabel" styleClass="muted" />
+                <Button fx:id="accountMakenKnop" maxWidth="Infinity" onAction="#handleAccountMaken" text="Account maken" styleClass="btn-primary,btn-lg" />
+                <HBox spacing="4" alignment="CENTER">
+                    <children>
+                        <Label text="Al een account?" styleClass="muted" />
+                        <Hyperlink fx:id="naarInlogLink" text="Inloggen" onAction="#handleNaarInloggen" />
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+    </children>
+</StackPane>
